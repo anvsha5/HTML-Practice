@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in Html</title>
+</head>
+
+<body>
+    <form action="submit.php" method="post">
+        <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" name="name" placeholder="Enter Name" required>
+        </div>
+        <div>
+            <label for="age">Age</label>
+            <input id="age" type="number" name="age" min="1" max="120" placeholder="Enter Age" required>
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="Enter Email" required>
+        </div>
+        <div>
+            <label for="pass">Password</label>
+            <input id="pass" type="password" name="pass" minlength="8" placeholder="Enter Password" required>
+        </div>
+        <div>
+            <label for="ph">Phone</label>
+            <input id="ph" type="tel" name="ph" placeholder="Enter Phone number" pattern="[0-9]{10}" maxlength="10"
+                required>
+        </div>
+        <div>
+            <label for="dob">DOB</label>
+            <input id="dob" type="date" name="dob" placeholder="Enter DOB" required>
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" required>
+                <option value="" disabled selected>Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div>
+            <p>Subscription Plans</p>
+            <input id="basic" type="radio" name="subscription" value="basic" required>
+            <label for="basic">Basic</label>
+            <input id="premium" type="radio" name="subscription" value="premium" required>
+            <label for="premium">Premium</label>
+            <input id="VIP" type="radio" name="subscription" value="VIP" required>
+            <label for="VIP">VIP</label>
+        </div>
+        <div>
+            <label for="msg">Comment</label>
+            <textarea name="comment" id="msg" rows="4" cols="30" placeholder="Enter your comment"></textarea>
+        </div>
+        <div>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the terms and conditions</label>
+        </div>
+        <div>
+            <label for="file">Upload File</label>
+            <input type="file" id="file" name="file" accept=".jpg, .jpeg, .pdf, .png" required>
+        </div>
+        <div>
+            <button type="reset">Reset</button>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+</body>
+
+</html>
